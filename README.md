@@ -8,7 +8,8 @@ A system-wide EQ for Windows. It EQs everything your PC plays (games, music, vid
   - AutoEq: corrections for about 8,800 headphones.
   - Crossfeed: for headphones.
 - **Gain** with a clip warning, and a power button to compare with the original sound.
-- **Setups per output:** headphones and speakers each keep their own. BragiEQ follows the output Windows uses.
+- **Setups per output:** headphones and speakers each keep their own. BragiEQ follows the output Windows uses. Changes are saved by themselves.
+- **Background mode:** can run in the tray only, without a taskbar icon.
 
 This repo only holds the downloads.
 
